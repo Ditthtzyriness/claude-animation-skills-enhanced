@@ -1,0 +1,27 @@
+{
+  "name": "animation-skills",
+  "version": "1.2.0",
+  "description": "Twelve Claude Code animation skills for reels, including verified-timing lyric typography up to 120 FPS, plus 11 visual animation styles.",
+  "author": {
+    "name": "Artem Novitckii",
+    "url": "https://novitckii.com"
+  },
+  "homepage": "https://novitckii.com/resources/animation-skills/",
+  "repository": "https://github.com/artemnovitckii/claude-animation-skills",
+  "license": "MIT",
+  "keywords": [
+    "120-fps",
+    "animation",
+    "hyperframes",
+    "instagram",
+    "kinetic-typography",
+    "kurzgesagt",
+    "low-poly",
+    "lyric-video",
+    "motion-graphics",
+    "music-synchronisation",
+    "reels",
+    "three.js",
+    "voxel"
+  ]
+}
